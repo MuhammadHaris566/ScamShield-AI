@@ -1,0 +1,58 @@
+[
+  {
+    "id": "KB001",
+    "title": "Phishing Prevention",
+    "content": "\n        Phishing messages may impersonate trusted organizations.\n        Common warning signs include unexpected requests,\n        suspicious links, urgency and requests for credentials.\n        Verify messages through independently obtained official\n        contact information. Avoid sharing passwords or OTPs.\n        ",
+    "source": "CISA",
+    "url": "https://www.cisa.gov/"
+  },
+  {
+    "id": "KB002",
+    "title": "Banking and OTP Fraud",
+    "content": "\n        Never disclose banking passwords, PINs or one-time\n        passwords to someone contacting you unexpectedly.\n        Contact your bank through its official application\n        or published customer support number.\n        ",
+    "source": "State Bank of Pakistan",
+    "url": "https://www.sbp.org.pk/"
+  },
+  {
+    "id": "KB003",
+    "title": "Fake Job Offers",
+    "content": "\n        Fraudulent job offers may promise unusually high salaries,\n        request advance payments or impersonate employers.\n        Verify vacancies through official company career pages.\n        An unexpected job offer is not proof of employment.\n        ",
+    "source": "Federal Trade Commission",
+    "url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB004",
+    "title": "Scholarship Fraud",
+    "content": "\n        Suspicious scholarship offers may request unexpected\n        payments or guarantee selection without assessment.\n        Verify eligibility, application procedures and fees\n        through official scholarship provider websites.\n        ",
+    "source": "Higher Education Commission Pakistan",
+    "url": "https://www.hec.gov.pk/"
+  },
+  {
+    "id": "KB005",
+    "title": "Prize and Lottery Scams",
+    "content": "\n        Unexpected prize notifications requesting payments,\n        banking information or verification codes are warning\n        signs of fraud. Verify whether you actually participated\n        in the relevant competition.\n        ",
+    "source": "Federal Trade Commission",
+    "url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB006",
+    "title": "Investment Fraud",
+    "content": "\n        Guaranteed high returns, pressure to invest immediately\n        and unverifiable investment platforms are warning signs.\n        Verify the organization's regulatory registration\n        before making financial commitments.\n        ",
+    "source": "SECP Pakistan",
+    "url": "https://www.secp.gov.pk/"
+  },
+  {
+    "id": "KB007",
+    "title": "Suspicious Website Safety",
+    "content": "\n        HTTPS alone does not establish website legitimacy.\n        Reputation services can identify known threats but\n        may not detect newly created malicious websites.\n        Verify domains independently and avoid entering\n        sensitive information on suspicious websites.\n        ",
+    "source": "Google Safe Browsing",
+    "url": "https://safebrowsing.google.com/"
+  },
+  {
+    "id": "KB008",
+    "title": "Online Impersonation",
+    "content": "\n        Scammers may impersonate relatives, government\n        organizations or businesses. Verify unexpected requests\n        using a separate trusted communication channel.\n        Logos and profile pictures do not prove authenticity.\n        ",
+    "source": "Federal Trade Commission",
+    "url": "https://consumer.ftc.gov/"
+  }
+]

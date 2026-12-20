@@ -1,0 +1,2 @@
+# Original notebook evaluation (before refactoring)
+12 synthetic cases: 10 correct, 2 inconclusive; coverage and overall correct rate 83.33%. Accuracy, precision, recall and F1 on the 10 conclusive cases: 100%. Average latency 4.63 seconds. English 4/4, Urdu 4/4, Roman Urdu 2/4 correct. System checks: 7/11 passed (63.64%). Failed: text analysis, advanced risk assessment, screenshot analysis, screenshot text extraction. Cause not established. These are historical notebook results, not results of the modular backend.

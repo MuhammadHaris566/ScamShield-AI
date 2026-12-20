@@ -1,0 +1,13 @@
+streamlit
+google-genai
+langgraph
+pydantic
+python-dotenv
+requests
+Pillow
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+scikit-learn
+matplotlib
