@@ -6,7 +6,6 @@
 
 ## 🌐 Live Application
 
-- **Live Demo:** https://scamshield-agentic-ai.streamlit.app/
 - **GitHub:** https://github.com/MuhammadHaris566/ScamShield-AI
 
 ## 📌 Project Overview
